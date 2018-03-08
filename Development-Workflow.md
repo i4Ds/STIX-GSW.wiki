@@ -1,0 +1,1 @@
+Describe here how developers are supposed to participate in the SW development
