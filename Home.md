@@ -1,4 +1,1 @@
-# Most important links to read for newcomers #
-[[Setup]]  
-[[Development Workflow]]  
-[[Communication Channels]]
+Please see the README.md in the project root folder
